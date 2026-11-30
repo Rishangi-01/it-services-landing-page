@@ -923,8 +923,7 @@
               "label": "Submit Enquiry",
               "submitting": "Submitting..."
             },
-            "privacyNotice": "Your information should be handled securely and confidentially by the connected booking system."
-            ,
+            "privacyNotice": "Your information should be handled securely and confidentially by the connected booking system.",
             "appointment": {
               "successTitle": "Request Prepared!",
               "successText": "Your form passed browser validation. To confirm a real appointment, this page needs to be connected to your booking system or backend API.",
@@ -1258,18 +1257,39 @@
             "items": [
               {
                 "icon": "Users",
-                "title": ["Expert", "Team"],
-                "text": ["A skilled team of", "professionals with", "real-world experience."]
+                "title": [
+                  "Expert",
+                  "Team"
+                ],
+                "text": [
+                  "A skilled team of",
+                  "professionals with",
+                  "real-world experience."
+                ]
               },
               {
                 "icon": "Lightbulb",
-                "title": ["Innovative", "Solutions"],
-                "text": ["Modern and", "future-ready", "technology for lasting growth."]
+                "title": [
+                  "Innovative",
+                  "Solutions"
+                ],
+                "text": [
+                  "Modern and",
+                  "future-ready",
+                  "technology for lasting growth."
+                ]
               },
               {
                 "icon": "ShieldCheck",
-                "title": ["Reliable", "& Secure"],
-                "text": ["Robust, scalable", "and secure solutions", "you can trust."]
+                "title": [
+                  "Reliable",
+                  "& Secure"
+                ],
+                "text": [
+                  "Robust, scalable",
+                  "and secure solutions",
+                  "you can trust."
+                ]
               },
               {
                 "icon": "/images/sustainable.png",
@@ -2748,19 +2768,60 @@
         "emailHref": "mailto:info@XYZ.com",
         "homeAriaLabel": "ORVEXIS Home",
         "navLinks": [
-          { "name": "Home", "href": "#home" },
-          { "name": "About Us", "href": "#about-us" },
-          { "name": "Services", "href": "#services" },
-          { "name": "Why Choose Us", "href": "#why-choose-us" },
-          { "name": "Testimonials", "href": "#testimonials" },
-          { "name": "Faqs", "href": "#faqs" },
-          { "name": "", "href": "" }
+          {
+            "name": "Home",
+            "href": "#home"
+          },
+          {
+            "name": "About Us",
+            "href": "#about-us"
+          },
+          {
+            "name": "Services",
+            "href": "#services"
+          },
+          {
+            "name": "Why Choose Us",
+            "href": "#why-choose-us"
+          },
+          {
+            "name": "Testimonials",
+            "href": "#testimonials"
+          },
+          {
+            "name": "Faqs",
+            "href": "#faqs"
+          },
+          {
+            "name": "",
+            "href": ""
+          }
         ],
         "socialLinks": [
-          { "name": "Facebook", "href": "#", "icon": "facebook", "size": 17 },
-          { "name": "LinkedIn", "href": "#", "icon": "linkedin", "size": 19 },
-          { "name": "X", "href": "#", "icon": "x", "size": 19 },
-          { "name": "YouTube", "href": "#", "icon": "youtube", "size": 20 }
+          {
+            "name": "Facebook",
+            "href": "#",
+            "icon": "facebook",
+            "size": 17
+          },
+          {
+            "name": "LinkedIn",
+            "href": "#",
+            "icon": "linkedin",
+            "size": 19
+          },
+          {
+            "name": "X",
+            "href": "#",
+            "icon": "x",
+            "size": 19
+          },
+          {
+            "name": "YouTube",
+            "href": "#",
+            "icon": "youtube",
+            "size": 20
+          }
         ],
         "contactLabel": "Contact Us",
         "contactHref": "#contact",
@@ -2768,7 +2829,11 @@
         "closeMenuLabel": "Close menu"
       },
       "hero": {
-        "badge": ["IT & Technology Solutions", "", ""],
+        "badge": [
+          "IT & Technology Solutions",
+          "",
+          ""
+        ],
         "badgeSeparator": "",
         "heading": "Technology Solutions",
         "accent": "",
@@ -2808,8 +2873,14 @@
           }
         },
         "buttons": [
-          { "label": "Explore Our Services", "href": "#services" },
-          { "label": "Get a Consultation", "href": "#contact" }
+          {
+            "label": "Explore Our Services",
+            "href": "#services"
+          },
+          {
+            "label": "Get a Consultation",
+            "href": "#contact"
+          }
         ]
       },
       "about": {
@@ -2860,7 +2931,10 @@
         },
         "experience": {
           "value": "4000+",
-          "lines": ["Satisfied", "Clients"]
+          "lines": [
+            "Satisfied",
+            "Clients"
+          ]
         }
       },
       "financialServices": {
@@ -2924,7 +2998,7 @@
               "reliable power",
               "whenever needed"
             ],
-            "image": "/images/about-solar-house.webp",
+            "image": "/images/software-development.webp",
             "alt": "Battery Storage Solutions"
           },
           {
@@ -2939,7 +3013,7 @@
               "performing efficiently",
               "expert maintenance"
             ],
-            "image": "/images/solar-field.webp",
+            "image": "/images/cloud-solutions.webp",
             "alt": "Operation & Maintenance"
           },
           {
@@ -2954,7 +3028,7 @@
               "choose the right solar solution",
               "for your needs"
             ],
-            "image": "/images/about-solar-main.webp",
+            "image": "/images/cybersecurity.webp",
             "alt": "Solar Energy Consultation"
           }
         ]
@@ -3007,7 +3081,10 @@
             "width": 160,
             "height": 120
           },
-          "headingLines": ["Your Trusted Partner", "Solar Energy"]
+          "headingLines": [
+            "Your Trusted Partner",
+            "Solar Energy"
+          ]
         },
         "tabs": [
           {
@@ -3050,12 +3127,36 @@
         "heading": "Trusted by Leading",
         "highlight": "Banks & Financial Institutions",
         "items": [
-          { "name": "HDFC Bank", "image": "/images/hdfc.webp", "width": 170 },
-          { "name": "ICICI Bank", "image": "/images/icici.webp", "width": 180 },
-          { "name": "SBI", "image": "/images/sbi.webp", "width": 145 },
-          { "name": "Axis Bank", "image": "/images/axis.webp", "width": 170 },
-          { "name": "Kotak Mahindra Bank", "image": "/images/kotak.webp", "width": 180 },
-          { "name": "IndusInd Bank", "image": "/images/indusind.webp", "width": 170 }
+          {
+            "name": "HDFC Bank",
+            "image": "/images/hdfc.webp",
+            "width": 170
+          },
+          {
+            "name": "ICICI Bank",
+            "image": "/images/icici.webp",
+            "width": 180
+          },
+          {
+            "name": "SBI",
+            "image": "/images/sbi.webp",
+            "width": 145
+          },
+          {
+            "name": "Axis Bank",
+            "image": "/images/axis.webp",
+            "width": 170
+          },
+          {
+            "name": "Kotak Mahindra Bank",
+            "image": "/images/kotak.webp",
+            "width": 180
+          },
+          {
+            "name": "IndusInd Bank",
+            "image": "/images/indusind.webp",
+            "width": 170
+          }
         ]
       },
       "team": {
@@ -3068,9 +3169,24 @@
         "shareTextTemplate": "{name} - {role} at FinSecure.",
         "imageAltTemplate": "{name} - {role}",
         "members": [
-          { "id": 1, "name": "Emily Carter", "role": "Investment Advisor", "image": "/images/team-1.webp" },
-          { "id": 2, "name": "Michael Brooks", "role": "Financial Consultant", "image": "/images/team-2.webp" },
-          { "id": 3, "name": "David Collins", "role": "Risk & Compliance Manager", "image": "/images/team-3.webp" }
+          {
+            "id": 1,
+            "name": "Emily Carter",
+            "role": "Investment Advisor",
+            "image": "/images/team-1.webp"
+          },
+          {
+            "id": 2,
+            "name": "Michael Brooks",
+            "role": "Financial Consultant",
+            "image": "/images/team-2.webp"
+          },
+          {
+            "id": 3,
+            "name": "David Collins",
+            "role": "Risk & Compliance Manager",
+            "image": "/images/team-3.webp"
+          }
         ]
       },
       "testimonials": {
@@ -3132,22 +3248,6 @@
             "image": "/images/rohit-sharma.webp",
             "review": "The ORVEXIS team understood our requirements perfectly and delivered a reliable solution. Their communication, support and attention to detail made the entire process smooth.",
             "message": "The ORVEXIS team understood our requirements perfectly and delivered a reliable solution. Their communication, support and attention to detail made the entire process smooth.",
-            "rating": 5
-          },
-          {
-            "id": 4,
-            "name": "Neha Kapoor",
-            "role": "Business Owner",
-            "image": "/images/priya-mehta.webp",
-            "review": "Their team helped us choose the perfect solar solution for our business. We are extremely happy with the quality, performance, and ongoing support.",
-            "rating": 5
-          },
-          {
-            "id": 5,
-            "name": "",
-            "role": "",
-            "image": "",
-            "review": "",
             "rating": 5
           }
         ]
@@ -3246,17 +3346,24 @@
           {
             "icon": "location",
             "title": "Our Location",
-            "lines": ["742 Evergreen Terrace,", "62704, United States"]
+            "lines": [
+              "742 Evergreen Terrace,",
+              "62704, United States"
+            ]
           },
           {
             "icon": "email",
             "title": "Email Us",
-            "lines": ["info@XYZ.com"]
+            "lines": [
+              "info@XYZ.com"
+            ]
           },
           {
             "icon": "CalendarClock",
             "title": "Working Hours",
-            "lines": ["Mon – Sat : 9:00 AM – 6:00 PM"]
+            "lines": [
+              "Mon – Sat : 9:00 AM – 6:00 PM"
+            ]
           }
         ],
         "subjects": [
@@ -3269,40 +3376,116 @@
         ],
         "headingPrefix": "for",
         "fields": {
-          "firstName": { "label": "Your Name", "name": "name", "placeholder": "Your Name", "type": "text", "autoComplete": "name" },
-          "lastName": { "placeholder": "", "type": "text" },
-          "email": { "label": "Your Email", "name": "email", "placeholder": "Your Email", "type": "email", "autoComplete": "email" },
-          "phone": { "placeholder": "Your Phone", "type": "tel" },
-          "subject": { "label": "Subject", "name": "subject", "placeholder": "Subject", "type": "text" },
-          "message": { "label": "Your Message", "name": "message", "placeholder": "Your Message", "type": "textarea", "rows": 4 }
+          "firstName": {
+            "label": "Your Name",
+            "name": "name",
+            "placeholder": "Your Name",
+            "type": "text",
+            "autoComplete": "name"
+          },
+          "lastName": {
+            "placeholder": "",
+            "type": "text"
+          },
+          "email": {
+            "label": "Your Email",
+            "name": "email",
+            "placeholder": "Your Email",
+            "type": "email",
+            "autoComplete": "email"
+          },
+          "phone": {
+            "placeholder": "Your Phone",
+            "type": "tel"
+          },
+          "subject": {
+            "label": "Subject",
+            "name": "subject",
+            "placeholder": "Subject",
+            "type": "text"
+          },
+          "message": {
+            "label": "Your Message",
+            "name": "message",
+            "placeholder": "Your Message",
+            "type": "textarea",
+            "rows": 4
+          }
         }
       },
       "footer": {
-        "ctaHeading": ["Get in Touch With Us", "for IT Solutions"],
+        "ctaHeading": [
+          "Get in Touch With Us",
+          "for IT Solutions"
+        ],
         "ctaHighlight": "IT Solutions",
         "brandLinkLabel": "ORVEXIS - IT Solutions & Technology",
         "brandLinkHref": "/",
         "description": "Delivering innovative, secure and scalable IT solutions that drive business growth and digital transformation.",
         "socialLinks": [
-          { "name": "Facebook", "href": "#", "icon": "facebook" },
-          { "name": "LinkedIn", "href": "#", "icon": "linkedin" },
-          { "name": "Instagram", "href": "#", "icon": "instagram" },
-          { "name": "YouTube", "href": "#", "icon": "youtube" },
-          { "name": "X", "href": "#", "icon": "x" }
+          {
+            "name": "Facebook",
+            "href": "#",
+            "icon": "facebook"
+          },
+          {
+            "name": "LinkedIn",
+            "href": "#",
+            "icon": "linkedin"
+          },
+          {
+            "name": "Instagram",
+            "href": "#",
+            "icon": "instagram"
+          },
+          {
+            "name": "YouTube",
+            "href": "#",
+            "icon": "youtube"
+          },
+          {
+            "name": "X",
+            "href": "#",
+            "icon": "x"
+          }
         ],
         "quickLinksHeading": "Quick Links",
         "quickLinks": [
-          { "name": "Home", "href": "#home" },
-          { "name": "About Us", "href": "#about-us" },
-          { "name": "Services", "href": "#services" },
-          { "name": "Why Choose Us", "href": "#why-choose-us" }
+          {
+            "name": "Home",
+            "href": "#home"
+          },
+          {
+            "name": "About Us",
+            "href": "#about-us"
+          },
+          {
+            "name": "Services",
+            "href": "#services"
+          },
+          {
+            "name": "Why Choose Us",
+            "href": "#why-choose-us"
+          }
         ],
         "teamLinksHeading": "Support",
         "teamLinks": [
-          { "name": "Why Choose Us", "href": "#why-choose-us" },
-          { "name": "Testimonials", "href": "#testimonials" },
-          { "name": "FAQs", "href": "#faqs" },
-          { "name": "Contact Us", "href": "#contact" }
+          {
+            "name": "Why Choose Us",
+            "href": "#why-choose-us"
+          },
+          {
+            "name": "Testimonials",
+            "href": "#testimonials"
+          },
+          {
+            "name": "FAQs",
+            "href": "#faqs"
+          },
+          {
+            "name": "Contact Us",
+            "href": "#contact"
+          }
         ],
         "contactHeading": "Contact Info",
         "contactDetails": [

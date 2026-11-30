@@ -151,7 +151,7 @@ const legacySiteMap = {
   highlights: sec.Highlights.variants.InsuranceHighlights1.items,
   about: sec.About.variants.InsuranceAbout1,
   whyChooseUs: sec.WhyChooseUs.variants.InsuranceWhyChooseUs1,
-  plans: sec.Plans.variants.InsurancePlans1,
+  plans: sec.Plans.variants.InsurancePlans1,  
   planDetail: sec.PlanDetail.variants.InsurancePlanDetail1,
   process: sec.Process.variants.InsuranceProcess1,
   stats: sec.Stats.variants.InsuranceStats1.items,

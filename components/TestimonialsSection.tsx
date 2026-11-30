@@ -134,7 +134,7 @@ export default function TestimonialsSection() {
             }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="absolute -left-3 -top-3 z-0 h-[105px] w-[150px] rounded-tl-[30px] border-l-[12px] border-t-[12px] border-[#c8794b] sm:-left-3 sm:-top-3 sm:h-[115px] sm:w-[160px]"
+            className="absolute -left-5 -top-5 z-0 h-[105px] w-[150px] rounded-tl-[30px] border-l-[12px] border-t-[12px] border-[#c8794b] sm:-5 sm:-top-5 sm:h-[115px] sm:w-[160px]"
           />
 
           {/* MAIN LAYOUT */}
@@ -146,19 +146,19 @@ export default function TestimonialsSection() {
                 shouldReduceMotion
                   ? { opacity: 0 }
                   : {
-                      opacity: 0,
-                      x: -70,
-                      rotateY: 12,
-                    }
+                    opacity: 0,
+                    x: -70,
+                    rotateY: 12,
+                  }
               }
               whileInView={
                 shouldReduceMotion
                   ? { opacity: 1 }
                   : {
-                      opacity: 1,
-                      x: 0,
-                      rotateY: 0,
-                    }
+                    opacity: 1,
+                    x: 0,
+                    rotateY: 0,
+                  }
               }
               viewport={{
                 once: true,
@@ -338,16 +338,15 @@ export default function TestimonialsSection() {
         <div className="mt-10 flex items-center justify-center gap-2">
           {testimonials.map((item, index) => (
             <button
-              key={item.name}
+              key={index}
               type="button"
               onClick={() => setActiveIndex(index)}
               aria-label={testimonialsSectionContentData.paginationLabelTemplate.replace("{number}", String(index + 1))}
               aria-current={activeIndex === index ? "true" : undefined}
-              className={`h-[10px] rounded-full transition-all duration-500 ${
-                activeIndex === index
-                  ? "w-[27px] bg-[#bd693b]"
-                  : "w-[10px] bg-[#e6d7cf] hover:bg-[#d4a98e]"
-              }`}
+              className={`h-[10px] rounded-full transition-all duration-500 ${activeIndex === index
+                ? "w-[27px] bg-[#bd693b]"
+                : "w-[10px] bg-[#e6d7cf] hover:bg-[#d4a98e]"
+                }`}
             />
           ))}
         </div>

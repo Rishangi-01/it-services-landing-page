@@ -40,7 +40,7 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, x: 0, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
-            className="absolute -left-3 -top-3 z-0 h-[145px] w-[145px] rounded-tl-[30px] border-l-[12px] border-t-[12px] border-[#c8794b] sm:-left-4 sm:-top-3 sm:h-[160px] sm:w-[160px]"
+            className="absolute -left-3 -top-5 z-0 h-[145px] w-[145px] rounded-tl-[30px] border-l-[12px] border-t-[12px] border-[#c8794b] sm:-left-4 sm:-top-5 sm:h-[160px] sm:w-[160px]"
           />
 
           {/* BOTTOM RIGHT ORANGE DECORATION */}
@@ -49,7 +49,7 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, x: 0, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="absolute -bottom-3 -right-3 z-0 h-[115px] w-[145px] rounded-br-[30px] border-b-[12px] border-r-[12px] border-[#e9b99d] sm:-bottom-3 sm:-right-3 sm:h-[135px] sm:w-[160px]"
+            className="absolute -bottom-5 -right-3 z-0 h-[115px] w-[145px] rounded-br-[30px] border-b-[12px] border-r-[12px] border-[#c8794b] sm:-bottom-5 sm:-right-3 sm:h-[135px] sm:w-[160px]"
           />
 
           {/* 3D BOOK PAGE IMAGE */}
@@ -62,19 +62,19 @@ export default function AboutSection() {
                 shouldReduceMotion
                   ? { opacity: 0 }
                   : {
-                      opacity: 0,
-                      rotateY: -82,
-                      scale: 0.96,
-                    }
+                    opacity: 0,
+                    rotateY: -82,
+                    scale: 0.96,
+                  }
               }
               whileInView={
                 shouldReduceMotion
                   ? { opacity: 1 }
                   : {
-                      opacity: 1,
-                      rotateY: 0,
-                      scale: 1,
-                    }
+                    opacity: 1,
+                    rotateY: 0,
+                    scale: 1,
+                  }
               }
               viewport={{
                 once: true,

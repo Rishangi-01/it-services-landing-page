@@ -1,8 +1,13 @@
 
 "use client";
 
+import { useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { A11y, Autoplay, Keyboard } from "swiper/modules";
+import type { Swiper as SwiperType } from "swiper";
+import "swiper/css";
 import {
   Code2,
   Cloud,
@@ -19,10 +24,12 @@ const iconMap = {
   ShieldCheck,
 };
 
-const services = financialServicesContentData.items.slice(0, 3);
+const services = financialServicesContentData.items;
 
 export default function ServicesSection() {
   const shouldReduceMotion = useReducedMotion();
+  const swiperRef = useRef<SwiperType | null>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
 
   return (
     <section
@@ -75,15 +82,47 @@ export default function ServicesSection() {
           </motion.p>
         </div>
 
-        {/* ================= SERVICE CARDS ================= */}
-        <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6 xl:gap-7">
-
+        {/* ================= SERVICE CARDS CAROUSEL ================= */}
+        <Swiper
+          modules={[A11y, Autoplay, Keyboard]}
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper;
+          }}
+          onSlideChange={(swiper) => {
+            setActiveIndex(swiper.realIndex);
+          }}
+          spaceBetween={24}
+          slidesPerView={1}
+          loop={services.length > 1}
+          autoplay={
+            shouldReduceMotion
+              ? false
+              : {
+                  delay: 3500,
+                  disableOnInteraction: false,
+                  pauseOnMouseEnter: true,
+                }
+          }
+          grabCursor
+          keyboard={{ enabled: true }}
+          breakpoints={{
+            640: {
+              slidesPerView: 2,
+              spaceBetween: 24,
+            },
+            1024: {
+              slidesPerView: 3,
+              spaceBetween: 28,
+            },
+          }}
+          className="!overflow-visible py-3"
+        >
           {services.map((service, index) => {
             const Icon = iconMap[service.icon as keyof typeof iconMap] ?? ShieldCheck;
 
             return (
-              <motion.article
-                key={service.number}
+              <SwiperSlide key={service.number} className="!h-auto">
+                <motion.article
                 initial={{
                   opacity: 0,
                   y: shouldReduceMotion ? 0 : 45,
@@ -204,9 +243,10 @@ export default function ServicesSection() {
 
                 </div>
               </motion.article>
+              </SwiperSlide>
             );
           })}
-        </div>
+        </Swiper>
 
         {/* ================= PAGINATION DOTS ================= */}
         <motion.div
@@ -215,11 +255,30 @@ export default function ServicesSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.5 }}
           className="mt-8 flex items-center justify-center gap-3"
-          aria-hidden="true"
+          role="tablist"
+          aria-label="Service slides"
         >
-          <span className="h-[11px] w-[11px] rounded-full bg-[#bd6935]" />
-          <span className="h-[11px] w-[11px] rounded-full bg-[#e6d6cd]" />
-          <span className="h-[11px] w-[11px] rounded-full bg-[#e6d6cd]" />
+          {services.map((service, index) => {
+            const isActive = activeIndex === index;
+            return (
+              <button
+                key={service.number}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                aria-label={`Go to ${service.title}`}
+                onClick={() => {
+                  swiperRef.current?.slideToLoop(index);
+                  setActiveIndex(index);
+                }}
+                className={`h-[11px] rounded-full transition-all duration-300 cursor-pointer ${
+                  isActive
+                    ? "w-7 bg-[#bd6935]"
+                    : "w-[11px] bg-[#e6d6cd] hover:bg-[#d8b4a0]"
+                }`}
+              />
+            );
+          })}
         </motion.div>
 
       </div>

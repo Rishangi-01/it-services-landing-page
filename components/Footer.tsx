@@ -49,9 +49,9 @@ export default function Footer() {
 
   const variants = reduceMotion
     ? {
-        hidden: { opacity: 1, y: 0 },
-        visible: { opacity: 1, y: 0 },
-      }
+      hidden: { opacity: 1, y: 0 },
+      visible: { opacity: 1, y: 0 },
+    }
     : itemVariants;
 
   return (
@@ -68,7 +68,7 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.15 }}
-          className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_0.95fr_1.15fr] lg:gap-0"
+          className="grid grid-cols-2 gap-10 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_0.95fr_1.15fr] lg:gap-0"
         >
 
           {/* ==================================
@@ -76,7 +76,7 @@ export default function Footer() {
           ================================== */}
           <motion.div
             variants={variants}
-            className="flex flex-col lg:pr-9"
+            className="lg:col-span-1 col-span-2 flex flex-col lg:pr-9"
           >
             <Link
               href={footerContentData.brandLinkHref}
@@ -89,7 +89,7 @@ export default function Footer() {
                 width={360}
                 height={100}
                 priority
-                className="h-auto w-[260px] object-contain transition-transform duration-500 group-hover:scale-[1.03] sm:w-[290px]"
+                className="h-auto w-[190px] object-contain transition-transform duration-500 group-hover:scale-[1.03] sm:w-[290px]"
               />
             </Link>
 
@@ -132,13 +132,13 @@ export default function Footer() {
               {footerContentData.teamLinks
                 .filter((link) => link.name && link.href)
                 .map((link) => (
-                <FooterLink
-                  key={link.name}
-                  href={link.href}
-                >
-                  {link.name}
-                </FooterLink>
-              ))}
+                  <FooterLink
+                    key={link.name}
+                    href={link.href}
+                  >
+                    {link.name}
+                  </FooterLink>
+                ))}
             </ul>
           </motion.div>
 
@@ -147,7 +147,7 @@ export default function Footer() {
           ================================== */}
           <motion.div
             variants={variants}
-            className="border-t border-white/20 pt-7 sm:col-span-2 sm:pt-7 lg:col-span-1 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-white/20 pt-7 col-span-2 sm:pt-7 lg:col-span-1 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           >
             <FooterHeading>{footerContentData.contactHeading}</FooterHeading>
 
@@ -264,11 +264,10 @@ function FooterLink({
         <ChevronRight
           size={17}
           strokeWidth={2.5}
-          className={`shrink-0 text-[#f28c18] transition-transform duration-300 ${
-            reduceMotion
-              ? ""
-              : "group-hover:translate-x-1"
-          }`}
+          className={`shrink-0 text-[#f28c18] transition-transform duration-300 ${reduceMotion
+            ? ""
+            : "group-hover:translate-x-1"
+            }`}
         />
 
         <span>{children}</span>

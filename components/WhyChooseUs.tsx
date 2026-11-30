@@ -60,7 +60,7 @@ export default function WhyChooseUs() {
 
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:gap-10 xl:gap-14">
 
-         
+
           <div className="min-w-0">
 
             {/* Eyebrow */}
@@ -186,7 +186,7 @@ export default function WhyChooseUs() {
                 duration: reduceMotion ? 0 : 0.8,
                 delay: 0.3,
               }}
-              className="absolute -left-3 -top-3 z-0 h-24 w-28 rounded-tl-[38px] border-l-[18px] border-t-[18px] border-[#c4774b] sm:-left-5 sm:-top-5 sm:h-32 sm:w-36 sm:border-l-[22px] sm:border-t-[22px]"
+              className="absolute -left-3 -top-3 z-0 h-24 w-28 rounded-tl-[38px] border-l-[18px] border-t-[18px] border-[#c4774b] sm:-left-6 sm:-top-6 sm:h-32 sm:w-36 sm:border-l-[22px] sm:border-t-[22px]"
             />
 
             {/* Bottom-right decorative corner */}
@@ -204,7 +204,7 @@ export default function WhyChooseUs() {
                 duration: reduceMotion ? 0 : 0.8,
                 delay: 0.45,
               }}
-              className="absolute -bottom-3 -right-3 z-0 h-24 w-28 rounded-br-[38px] border-b-[18px] border-r-[18px] border-[#c4774b] sm:-bottom-5 sm:-right-5 sm:h-32 sm:w-36 sm:border-b-[22px] sm:border-r-[22px]"
+              className="absolute -bottom-3 -right-3 z-0 h-24 w-28 rounded-br-[38px] border-b-[18px] border-r-[18px] border-[#c4774b] sm:-bottom-6 sm:-right-6 sm:h-32 sm:w-36 sm:border-b-[22px] sm:border-r-[22px]"
             />
 
             {/* Image Wrapper */}
